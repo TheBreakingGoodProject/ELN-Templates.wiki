@@ -1,4 +1,4 @@
-# [Home](add a link to the wiki tab of your ELN repository)
+# [Home](https://github.com/TheBreakingGoodProject/ELN-Templates/wiki) - link to your wiki home page
 
 # Projects
 
